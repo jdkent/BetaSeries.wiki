@@ -1,7 +1,11 @@
 **sub** -> **reg** -> T1toMNI_warp.nii.gz
+
                       func2T1.mat
+
                       func2MNI_warp.nii.gz
+
                       MNI2func_warp.nii.gz
+
            **func** -> **PRE_ICA** -> **mc** -> mcImg output
                                       PRE_ICA_func.nii.gz
                                       **QA** -> html report of outliers and if motion is extreme (generate warning text if there are too many outliers)
