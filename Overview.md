@@ -1,7 +1,7 @@
 Inputs: func (skullstripped?), T1_head, T1_brain, evs, nuisance regressors (either time series or list), seed regions
 Structure of Code:
 
-ICA PREP-
+###ICA PREP
  make transforms:
  T1toMNI
  func2T1
@@ -18,24 +18,24 @@ ICA PREP-
  3dtoutcout?
  fsl_motion_out
 
-ICA RUN-
+###ICA RUN-
  run ICA_AROMA
 
-POST ICA_AROMA-
+###POST ICA_AROMA-
  temporal smoothing
  bandpass filter?
  nuisance regessors (standard space) (option for subject space)
 
-Fit Betas to data (afni LSS)-
+###Fit Betas to data (afni LSS)-
  afni LSS
 
-Extract seed betas-
+###Extract seed betas-
  for each ev:
   for each seed:
    3dmaskave (seed regions)
    fslmeants (seed regions)
 
-Calculate Beta correlation map-
+###Calculate Beta correlation map-
  pearson's correlation
  (spearman's correlation?)
  QC: check normality of residuals
