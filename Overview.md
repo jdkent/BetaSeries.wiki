@@ -1,4 +1,12 @@
-Inputs: func (skullstripped?), T1_head, T1_brain, evs, nuisance regressors (either time series or rois), seed regions (or seed ts)
+Inputs: 
+func 
+T1_head 
+T1_brain 
+evs 
+nuisance regressors (either time series or rois) 
+seed regions (or seed ts)
+smooth (how much or none)
+
 Structure of Code:
 
 ###ICA PREP
