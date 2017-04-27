@@ -36,7 +36,7 @@ Structure of Code:
 *  nuisance regessors (rois in standard space)
 *  extract seed timeseries (either eigenvariate or mean)
 
-###Fit Betas to data (afni LSS)-
+###Fit Betas to data (LSS)-
 * pybetaseries used 
 * applied to both the seed region and the entire brain.
 * outputs a 4-D volume for each task condition, the length of the 4-D volume is the number of trials for that task condition 
