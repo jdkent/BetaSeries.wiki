@@ -1,10 +1,10 @@
-Inputs: 
-func 
-T1_head 
-T1_brain 
-evs (3 column txt files)
-nuisance regressors (either time series or rois) 
-seed regions
+Inputs:   
+func  
+T1_head  
+T1_brain  
+evs (3 column txt files)  
+nuisance regressors (either time series or rois)  
+seed regions  
 NOTE: every seed region (presumably a midbrain region) gets its own list of nuisance regressors (to regress out the influence of nearby midbrain rois).
 
 Structure of Code:
